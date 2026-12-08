@@ -1,4 +1,4 @@
-**Website Pengaduan Sekolah
+Website Pengaduan Sekolah
 Aplikasi pengaduan sekolah berbasis web yang dibuat menggunakan PHP
 Native, MySQL, PDO, dan Bootstrap 5. Aplikasi ini membantu siswa
 menyampaikan laporan mengenai masalah atau kerusakan di lingkungan
@@ -87,4 +87,4 @@ Catatan Pengembangan
 - Pastikan setiap akun memiliki peran dan hak akses yang sesuai.
 Pengembang
 Project ini dibuat sebagai project pembelajaran dan pengembangan
-aplikasi web pada bidang Rekayasa Perangkat Lunak (RPL).**
+aplikasi web pada bidang Rekayasa Perangkat Lunak (RPL).
